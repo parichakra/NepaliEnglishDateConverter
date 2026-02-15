@@ -6,13 +6,10 @@ import com.parichakra.nepalienglishdateconverter.dto.BsDateRequest;
 import com.parichakra.nepalienglishdateconverter.dto.DateConversionResult;
 import com.parichakra.nepalienglishdateconverter.service.DateConversionService;
 import org.springframework.beans.factory.annotation.Autowired;
-import org.springframework.web.bind.annotation.PostMapping;
-import org.springframework.web.bind.annotation.RequestBody;
-import org.springframework.web.bind.annotation.RequestMapping;
-import org.springframework.web.bind.annotation.RestController;
+import org.springframework.web.bind.annotation.*;
 
 import java.time.LocalDateTime;
-
+@CrossOrigin(origins = "*")
 @RestController
 @RequestMapping("/api/date")
 public class DateConversionController {

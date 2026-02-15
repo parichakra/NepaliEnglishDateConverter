@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>AD to BS Date Converter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>AD ⇄ BS Date Converter</h1>
+
+    <div class="cards">
+        <!-- BS to AD -->
+        <div class="card">
+            <h2>BS to AD</h2>
+
+            <label>BS Date</label><br>
+            <input type="number" id="bsYear" placeholder="Year">
+            <input type="number" id="bsMonth" placeholder="Month">
+            <input type="number" id="bsDay" placeholder="Day">
+
+            <br>
+            <button onclick="convertBsToAd()">Convert to AD</button>
+
+            <div class="result-box">
+                <p>AD Result:</p>
+                <input type="text" id="adResult" readonly>
+
+            </div>
+        </div>
+
+        <!-- AD to BS -->
+        <div class="card">
+            <h2>AD to BS</h2>
+
+            <label>AD Date</label><br>
+            <input type="number" id="adYear" placeholder="Year">
+            <input type="number" id="adMonth" placeholder="Month">
+            <input type="number" id="adDay" placeholder="Day">
+
+            <br>
+            <button onclick="convertAdToBs()">Convert to BS</button>
+
+            <div class="result-box">
+                <p>BS Result:</p>
+                <input type="text" id="bsResult" readonly>
+
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
